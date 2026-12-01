@@ -611,9 +611,19 @@
   "j0cxSBuQhj8",
   "ROI-oPNT7wk",
   "bo0UNzEzCbE",
-  "cobDF_vrHmI"
+  "cobDF_vrHmI",
+  "H8dJCS5yV5U"
  ],
  "drills": [
+  [
+   "kim",
+   "H8dJCS5yV5U",
+   "드리블",
+   "고급",
+   "속공 시 사용하기 좋은 크로스잽 옵션 5가지",
+   "속공 시 사용하기 좋은 크로스잽 옵션 5가지 — 코치님 영상을 보고 따라해 보세요.",
+   ""
+  ],
   [
    "kim",
    "cobDF_vrHmI",
@@ -873,6 +883,11 @@
  ],
  "patterns": {
   "fb-3lane": [
+   {
+    "yt": "H8dJCS5yV5U",
+    "coach": "kim",
+    "t": "속공 시 사용하기 좋은 크로스잽 옵션 5가지"
+   },
    {
     "yt": "eS3PK6rtot0",
     "coach": "kim",
