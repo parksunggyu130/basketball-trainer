@@ -614,9 +614,20 @@
   "cobDF_vrHmI",
   "H8dJCS5yV5U",
   "qsyVOZGsf7I",
-  "PKllYZ2jQ_A"
+  "PKllYZ2jQ_A",
+  "nWUu23uUE-Y",
+  "RnXlqah2lts"
  ],
  "drills": [
+  [
+   "kim",
+   "nWUu23uUE-Y",
+   "드리블",
+   "고급",
+   "실전에서 100% 먹히는 스핀무브 5가지 움직임",
+   "실전에서 100% 먹히는 스핀무브 5가지 움직임 — 코치님 영상을 보고 따라해 보세요.",
+   ""
+  ],
   [
    "ko",
    "PKllYZ2jQ_A",
@@ -915,6 +926,11 @@
    }
   ],
   "motion": [
+   {
+    "yt": "RnXlqah2lts",
+    "coach": "ko",
+    "t": "3인 스페인 스크린 공격 전술"
+   },
    {
     "yt": "mfgv4ITUbj4",
     "coach": "ko",
